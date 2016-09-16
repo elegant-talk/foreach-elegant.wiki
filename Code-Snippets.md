@@ -19,6 +19,19 @@ for item in items
     console.log(item)
 ```
 
+CoffeeScript Compiled:
+
+``` javascript
+var i, item, items, len;
+
+items = ['a', 'b', 'c'];
+
+for (i = 0, len = items.length; i < len; i++) {
+  item = items[i];
+  console.log(item);
+}
+```
+
 ES6:
 
 ``` javascript
