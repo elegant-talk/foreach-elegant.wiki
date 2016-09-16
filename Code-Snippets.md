@@ -14,7 +14,7 @@
 }
 ```
 
-``` markdown
+``` html
 
 <h3>Contributors</h3>
 
